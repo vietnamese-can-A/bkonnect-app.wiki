@@ -14,7 +14,7 @@ BKonnect is a proposed mobile application designed to help students report, sear
 4. [Evidence Plan](https://google.com)
 5. [User / Market Research](https://google.com)
 6. [Existing Solutions & Alternatives](https://google.com)
-7. [Evidence Evaluation & Product Decisions](https://google.com)
+7. [Evidence Evaluation & Product Decisions](https://github.com/vietnamese-can-A/bkonnect-app/wiki/Evidence-Evaluation-&-Product-Decisions)
 8. [Business Canvas](https://google.com)
 9. [Impact–Effort Matrix](https://google.com)
 10. [MVP Scope](https://google.com)
