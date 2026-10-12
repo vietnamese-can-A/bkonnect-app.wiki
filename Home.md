@@ -8,19 +8,19 @@ BK Connect is a proposed mobile application designed to help students report, se
 
 ## Project Documentation
 
-1. [[Project Direction]()](Project-Direction)
-2. [[Mobile Product Rationale]()](Mobile-Product-Rationale)
-3. [[Critical Assumptions]()](Critical-Assumptions)
-4. [[Evidence Plan]()](Evidence-Plan)
-5. [[User / Market Research]()](User-Market-Research)
-6. [[Existing Solutions & Alternatives]()](Existing-Solutions-and-Alternatives)
-7. [[Evidence Evaluation & Product Decisions]()](Evidence-Evaluation-and-Product-Decisions)
-8. [[Business Canvas]()](Business-Canvas)
-9. [[Impact–Effort Matrix]()](Impact-Effort-Matrix)
-10. [[MVP Scope]()](MVP-Scope)
-11. [[User Stories]()](User-Stories)
-12. [[Critical User Flows]()](Critical-User-Flows)
-13. [[Project Plan]()](Project-Plan)
+1. [Project Direction](https://google.com)
+2. [Mobile Product Rationale](https://google.com)
+3. [Critical Assumptions](https://google.com)]
+4. [Evidence Plan](https://google.com)]
+5. [User / Market Research](https://google.com)]
+6. [Existing Solutions & Alternatives](https://google.com)
+7. [Evidence Evaluation & Product Decisions](https://google.com)
+8. [Business Canvas](https://google.com)
+9. [Impact–Effort Matrix](https://google.com)
+10. [MVP Scope](https://google.com)
+11. [User Stories](https://google.com)
+12. [Critical User Flows](https://google.com)
+13. [Project Plan](https://google.com)
 
 ## Project Links
 
