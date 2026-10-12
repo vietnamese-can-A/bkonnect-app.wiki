@@ -19,46 +19,46 @@ Cho phép sinh viên báo cáo đồ vật bị mất hoặc đăng thông tin v
 
 ```mermaid
 flowchart TD
-    A([Bắt đầu]) --> B[Mở BKonnect]
-    B --> C[Nhập thông tin đăng nhập]
-    C --> D{Đăng nhập thành công?}
+    A([Start]) --> B[Open BKonnect]
+    B --> C[Enter login credentials]
+    C --> D{Login successful?}
 
-    D -- Không --> E[Hiển thị lỗi đăng nhập]
-    E --> F{Thử đăng nhập lại?}
-    F -- Có --> C
-    F -- Không --> Z([Kết thúc])
+    D -- No --> E[Display login error]
+    E --> F{Retry login?}
+    F -- Yes --> C
+    F -- No --> Z([End])
 
-    D -- Có --> G[Chọn loại tin đăng]
-    G --> H{Loại tin?}
+    D -- Yes --> G[Choose report type]
+    G --> H{Report type?}
 
-    H -- Tin nhặt được --> I[Chụp hoặc tải ảnh đồ vật lên]
-    I --> J[Nhập tên đồ vật và danh mục]
-    J --> K[Nhập địa điểm nhặt được]
-    K --> L[Nhập nơi đang cất giữ đồ vật]
-    L --> M[Mô tả đồ vật]
+    H -- Found item --> I[Take or upload item photo]
+    I --> J[Enter item name and category]
+    J --> K[Enter found location]
+    K --> L[Enter item storage location]
+    L --> M[Enter item description]
 
-    H -- Tin báo mất --> N[Nhập thông tin đồ vật]
-    N --> O[Nhập địa điểm nghi làm mất]
-    O --> P[Nhập thời gian làm mất]
-    P --> Q[Cung cấp bằng chứng sở hữu]
+    H -- Lost item --> N[Enter item information]
+    N --> O[Enter suspected lost location]
+    O --> P[Enter time of loss]
+    P --> Q[Provide ownership evidence]
 
-    M --> R[Kiểm tra thông tin tin đăng]
+    M --> R[Validate report information]
     Q --> R
-    R --> S{Thông tin hợp lệ?}
+    R --> S{Information valid?}
 
-    S -- Không --> T[Hiển thị lỗi kiểm tra]
+    S -- No --> T[Display validation errors]
     T --> G
 
-    S -- Có --> U[Xem lại tin đăng]
-    U --> V{Xác nhận đăng tin?}
-    V -- Không --> G
-    V -- Có --> W[Gửi tin đăng]
+    S -- Yes --> U[Review report]
+    U --> V{Confirm publication?}
+    V -- No --> G
+    V -- Yes --> W[Submit report]
 
-    W --> X{Đăng tin thành công?}
-    X -- Không --> Y[Hiển thị lỗi và cho phép thử lại]
+    W --> X{Publication successful?}
+    X -- No --> Y[Display error and allow retry]
     Y --> W
-    X -- Có --> AA[Hiển thị tin đăng đã được đăng]
-    AA --> AB([Kết thúc])
+    X -- Yes --> AA[Display published report]
+    AA --> AB([End])
 ```
 
 ### Các bước chính
@@ -87,49 +87,49 @@ Cho phép sinh viên cho rằng mình là chủ sở hữu của một đồ v�
 
 ```mermaid
 flowchart TD
-    A([Bắt đầu]) --> B[Mở BKonnect]
-    B --> C[Đăng nhập]
-    C --> D{Đăng nhập thành công?}
+    A([Start]) --> B[Open BKonnect]
+    B --> C[Log in]
+    C --> D{Login successful?}
 
-    D -- Không --> E[Hiển thị lỗi đăng nhập]
-    E --> F{Thử đăng nhập lại?}
-    F -- Có --> C
-    F -- Không --> Z([Kết thúc])
+    D -- No --> E[Display login error]
+    E --> F{Retry login?}
+    F -- Yes --> C
+    F -- No --> Z([End])
 
-    D -- Có --> G[Tìm kiếm tin báo nhặt được đồ]
-    G --> H{Tìm thấy tin phù hợp?}
+    D -- Yes --> G[Search found-item reports]
+    G --> H{Matching report found?}
 
-    H -- Không --> I[Thay đổi tiêu chí tìm kiếm]
+    H -- No --> I[Change search criteria]
     I --> G
 
-    H -- Có --> J[Xem chi tiết tin đăng]
-    J --> K[Chọn yêu cầu nhận lại đồ]
-    K --> L[Mô tả các đặc điểm riêng của đồ vật]
-    L --> M[Chụp hoặc tải ảnh minh chứng lên]
-    M --> N[Gửi yêu cầu nhận lại đồ]
-    N --> O{Gửi yêu cầu thành công?}
+    H -- Yes --> J[View report details]
+    J --> K[Select Request Item Return]
+    K --> L[Describe private item details]
+    L --> M[Take or upload supporting photo]
+    M --> N[Submit return request]
+    N --> O{Submission successful?}
 
-    O -- Không --> P[Hiển thị thông báo lỗi]
-    P --> Q{Thử gửi lại?}
-    Q -- Có --> N
-    Q -- Không --> Z
+    O -- No --> P[Display error]
+    P --> Q{Retry submission?}
+    Q -- Yes --> N
+    Q -- No --> Z
 
-    O -- Có --> R[Chờ người nhặt được xem xét yêu cầu]
-    R --> S{Yêu cầu được chấp nhận?}
+    O -- Yes --> R[Wait for finder to review request]
+    R --> S{Request accepted?}
 
-    S -- Không --> T[Thông báo yêu cầu bị từ chối]
+    S -- No --> T[Notify student of rejection]
     T --> Z
 
-    S -- Có --> U[Mở chức năng nhắn tin]
-    U --> V[Đề xuất thời gian và địa điểm gặp mặt]
-    V --> W{Hai bên đồng ý?}
+    S -- Yes --> U[Open messaging feature]
+    U --> V[Propose meeting time and location]
+    V --> W{Both parties agree?}
 
-    W -- Không --> X[Trao đổi và đề xuất lịch hẹn khác]
+    W -- No --> X[Propose an alternative schedule]
     X --> V
 
-    W -- Có --> Y[Gặp mặt và trao trả đồ vật]
-    Y --> AA[Xác nhận đã trao trả đồ vật]
-    AA --> AB([Kết thúc])
+    W -- Yes --> Y[Meet and return the item]
+    Y --> AA[Confirm item return]
+    AA --> AB([End])
 ```
 
 ### Các bước chính
