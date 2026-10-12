@@ -27,4 +27,4 @@ BK Connect is a proposed mobile application designed to help students report, se
 - GitHub Organization: [Add organization link]
 - GitHub Repository: [Add repository link]
 - GitHub Project: [Add project link]
-- Research Evidence: (https://docs.google.com/forms/d/e/1FAIpQLSdbGwgJQxPpJF3K_2K7aiFtQ9ZBSCbcRP9Ez0fhj8DJIio5zQ/viewform)
+- Research Evidence: [Link Survey](https://docs.google.com/forms/d/e/1FAIpQLSdbGwgJQxPpJF3K_2K7aiFtQ9ZBSCbcRP9Ez0fhj8DJIio5zQ/viewform)
