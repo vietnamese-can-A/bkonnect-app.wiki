@@ -19,7 +19,7 @@ BK Connect is a proposed mobile application designed to help students report, se
 9. [Impact–Effort Matrix](https://google.com)
 10. [MVP Scope](https://google.com)
 11. [User Stories](https://google.com)
-12. [Critical User Flows](https://google.com)
+12. [Critical User Flows](https://github.com/vietnamese-can-A/bkonnect-app/wiki/Critical-User-Flows)
 13. [Project Plan](https://google.com)
 
 ## Project Links
