@@ -1,8 +1,8 @@
-# BK Connect — Project Wiki
+# BKonnect — Project Wiki
 
-Welcome to the BK Connect project documentation.
+Welcome to the BKonnect project documentation.
 
-BK Connect is a proposed mobile application designed to help students report, search for, and recover lost items within the university campus.
+BKonnect is a proposed mobile application designed to help students report, search for, and recover lost items within the university campus.
 
 ## Project Documentation
 
