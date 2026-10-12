@@ -10,9 +10,9 @@ BK Connect is a proposed mobile application designed to help students report, se
 
 1. [Project Direction](https://google.com)
 2. [Mobile Product Rationale](https://google.com)
-3. [Critical Assumptions](https://google.com)]
-4. [Evidence Plan](https://google.com)]
-5. [User / Market Research](https://google.com)]
+3. [Critical Assumptions](https://google.com)
+4. [Evidence Plan](https://google.com)
+5. [User / Market Research](https://google.com)
 6. [Existing Solutions & Alternatives](https://google.com)
 7. [Evidence Evaluation & Product Decisions](https://google.com)
 8. [Business Canvas](https://google.com)
