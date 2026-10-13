@@ -65,9 +65,9 @@
 - ✓: Có hỗ trợ tính năng.
 - △: Hỗ trợ một phần hoặc chưa rõ mức độ hỗ trợ.
 - —: Chưa có bằng chứng hỗ trợ tính năng.
-- BKonnect*: Các tính năng được đề xuất phát triển, chưa phải tính năng đã triển khai.
+- **BKonnect\*:** Các tính năng được đề xuất phát triển, chưa phải tính năng đã triển khai.
 
-**Lưu ý:** Bảng được tổng hợp từ thông tin tham khảo về các giải pháp, chưa phải kết quả kiểm thử trực tiếp tất cả sản phẩm.
+*Lưu ý: Bảng được tổng hợp từ thông tin tham khảo về các giải pháp, chưa phải kết quả kiểm thử trực tiếp tất cả sản phẩm.*
 
 ## 4. Evidence Evaluation
 
@@ -77,7 +77,7 @@
 | iLost và CampusClaim giới thiệu quy trình xác minh quyền sở hữu. | Trung bình: Có cơ sở tham khảo về chức năng, nhưng chưa đủ bằng chứng đánh giá hiệu quả thực tế. | Tích hợp chức năng Claim, yêu cầu người nhận cung cấp thông tin xác minh quyền sở hữu. |
 | NotLost giới thiệu khả năng gợi ý khớp thông tin đồ thất lạc. | Trung bình: Cho thấy hướng giải pháp kỹ thuật, chưa chứng minh hiệu quả khi áp dụng tại HCMUT. | Triển khai matching cơ bản trước, sau đó cân nhắc nâng cấp bằng AI. |
 | CampusFind sử dụng Flutter/Firebase để xây dựng ứng dụng Lost & Found. | Trung bình: Có tài liệu mã nguồn tham khảo, nhưng chưa chứng minh khả năng vận hành thực tế. | Tham khảo kiến trúc kỹ thuật để phát triển MVP của BKonnect. |
-| Sinh viên HCMUT sẽ chuyển từ Facebook sang sử dụng BKonnect. | Chưa đủ bằng chứng: Chưa có dữ liệu khảo sát hoặc thử nghiệm với người dùng mục tiêu. | Khảo sát sinh viên hai cơ sở, thử nghiệm prototype và đánh giá mức độ sẵn sàng sử dụng. |
+| **A2:** Sinh viên HCMUT sẵn sàng sử dụng BKonnect khi có nhu cầu tìm kiếm hoặc trao trả đồ thất lạc. Khảo sát ban đầu: 9/17 người (52,9%) chắc chắn cài bản Beta; 4/17 (23,5%) chỉ cài khi mất hoặc nhặt đồ; 4/17 (23,5%) muốn xem đánh giá từ bạn bè trước. | Bằng chứng sơ bộ, chưa đủ xác nhận A2: 17 phản hồi, trong đó 16 người chủ yếu học tại Dĩ An và 1 người học ở cả hai cơ sở. Ý định cài đặt không đồng nghĩa với hành vi sử dụng thực tế. | Phối hợp với Người 1 khảo sát bổ sung tại CS1 và thử nghiệm prototype/MVP theo Evidence Plan; đánh giá cả ý định, niềm tin và hành vi sử dụng khi có nhu cầu. |
 
 ### Nhận định tổng hợp
 
@@ -86,14 +86,17 @@
 
 ## 5. Product Decision
 
-- **KEEP** – Giữ định hướng campus-first, đăng tin mất/nhặt, tìm kiếm theo tòa nhà và Claim có bằng chứng nhận dạng ẩn.
-- **REVISE** – Email trường chỉ xác thực tài khoản, không chứng minh quyền sở hữu; bổ sung kiểm soát gian lận, báo cáo vi phạm, giới hạn Claim. Matching MVP nên bắt đầu từ danh mục, thời gian, địa điểm và từ khóa, chưa phụ thuộc AI phức tạp.
-- **REJECT** – Không thêm chức năng mua bán đồ thất lạc, không công khai thông tin nhạy cảm như số giấy tờ đầy đủ, mật khẩu, mã thiết bị hay vị trí chính xác của đồ giá trị.
-- **INVESTIGATE FURTHER** – Xác minh khả năng SSO/email HCMUT, nhu cầu thực tế, cách xử lý tài sản giá trị, trách nhiệm bảo quản và mô hình phối hợp với bảo vệ/đơn vị quản lý.
+**KEEP** – Giữ định hướng campus-first, đăng tin mất/nhặt, tìm kiếm theo tòa nhà và Claim có bằng chứng nhận dạng ẩn.
+
+**REVISE** – Email trường chỉ xác thực tài khoản, không chứng minh quyền sở hữu. Khảo sát ghi nhận một số người muốn có thêm cách đăng nhập và có người không thích dùng email trường; cần thử nghiệm phương án xác thực thuận tiện nhưng an toàn. Bổ sung kiểm soát gian lận, báo cáo vi phạm, giới hạn Claim. Matching MVP nên bắt đầu từ danh mục, thời gian, địa điểm và từ khóa, chưa phụ thuộc AI phức tạp. Vì 4/17 người chỉ cài khi mất hoặc nhặt đồ, cần giúp người dùng tiếp cận ứng dụng dễ dàng đúng lúc phát sinh nhu cầu.
+
+**REJECT** – Không thêm chức năng mua bán đồ thất lạc, không công khai thông tin nhạy cảm như số giấy tờ đầy đủ, mật khẩu, mã thiết bị hay vị trí chính xác của đồ giá trị.
+
+**INVESTIGATE FURTHER** – Tiếp tục kiểm chứng A2. Khảo sát có 9/17 người chắc chắn cài Beta, 4/17 chỉ cài khi cần và 4/17 muốn xem đánh giá trước; đây là ý định tự báo cáo, chưa phải hành vi thực tế. Mẫu nhỏ và chủ yếu tại CS2. Phối hợp với Người 1 triển khai Evidence Plan, bổ sung mẫu CS1 và thử nghiệm prototype/MVP. Đồng thời xác minh SSO/email HCMUT, xử lý tài sản giá trị, trách nhiệm bảo quản và phối hợp với bảo vệ/đơn vị quản lý.
 
 ## 6. Kết luận
 
-Quyết định tổng thể: **KEEP WITH REVISIONS**. BKonnect không mới về loại hình Lost & Found; lợi thế cần được chứng minh ở mức độ phù hợp với HCMUT, quy trình an toàn và trải nghiệm trao trả thuận tiện. Chỉ nên mở rộng sau khi thử nghiệm MVP và thu thập bằng chứng sử dụng thực tế.
+Quyết định tổng thể: **KEEP WITH REVISIONS**. Khảo sát sơ bộ ghi nhận 14/17 người từng thất lạc đồ và 13/17 người thấy bất tiện do thiếu kênh tập trung; phản hồi còn đề cập bài đăng bị trôi, duyệt lâu và khó xác minh chủ sở hữu. Về A2, 9/17 người chắc chắn cài Beta, 4/17 chỉ cài khi cần và 4/17 muốn xem đánh giá trước. Kết quả này hỗ trợ tiếp tục nghiên cứu BKonnect nhưng chưa chứng minh hành vi sử dụng thực tế. Nhóm cần kiểm chứng A2, cân nhắc trải nghiệm đăng nhập và thử nghiệm MVP trước khi mở rộng.
 
 ## 7. Nguồn tham khảo
 
