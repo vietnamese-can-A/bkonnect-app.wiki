@@ -1,5 +1,3 @@
-# Các luồng người dùng quan trọng — BKonnect
-
 ## 1. Tổng quan
 
 Trang này mô tả hai luồng người dùng quan trọng của BKonnect:
