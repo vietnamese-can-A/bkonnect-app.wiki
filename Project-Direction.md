@@ -1,4 +1,3 @@
-# Project Direction
 
 ## 1. Project Overview
 
