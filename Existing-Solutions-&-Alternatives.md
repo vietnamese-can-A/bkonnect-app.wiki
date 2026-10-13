@@ -45,3 +45,12 @@
 - **Ưu điểm:** Tham khảo cách xây dựng MVP Flutter/Firebase.
 - **Hạn chế:** Mã nguồn không chứng minh hiệu quả vận hành hay mức độ chấp nhận của người dùng.
 - **Cơ hội cải tiến:** Kiểm chứng và triển khai thực tế ở HCMUT.
+
+## 3. Nguồn tham khảo
+
+- iLost: https://support.ilost.co/en/articles/341039-how-does-ilost-actually-work
+- Foundify: https://www.foundify.com/app
+- NotLost: https://notlost.com/lost-and-found-software-features/
+- CampusClaim: https://campusclaim.com/
+- CampusFind: https://github.com/Gennnnjii/campusfind-lost-found
+- Facebook Groups: https://engineering.fb.com/2026/04/21/ml-applications/modernizing-the-facebook-groups-search-to-unlock-the-power-of-community-knowledge/
