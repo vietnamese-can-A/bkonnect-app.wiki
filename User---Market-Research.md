@@ -32,14 +32,16 @@ tổng tỷ lệ có thể vượt quá 100% vì mỗi người trả lời có 
 hơn một lựa chọn.
 
 <img width="990" height="570" alt="image" src="https://github.com/user-attachments/assets/83b2f989-0cc7-47a1-bed7-f5b83e76b54a" />
-Hình 1. Trải nghiệm làm mất đồ cá nhân trong khuôn viên trường.
+<p align="center">## Hình 1. Trải nghiệm làm mất đồ cá nhân trong khuôn viên trường.</p>
+
 
 Diễn giải: 14/17 người trả lời (82,4%) cho biết đã từng làm mất đồ trong
 trường ít nhất một lần. Điều này cho thấy vấn đề này khá quen thuộc với
 phần lớn người tham gia trong mẫu khảo sát.
 
 <img width="990" height="568" alt="image" src="https://github.com/user-attachments/assets/16dffa1d-db85-40e5-8f1b-d32df473c31f" />
-Hình 2. Các cách hiện được sử dụng để tìm đồ thất lạc.
+<p align="center">## Hình 2. Các cách hiện được sử dụng để tìm đồ thất lạc.</p>
+
 
 Diễn giải: Sinh viên kết hợp nhiều phương thức: 15/17 (88,2%) tự tìm,
 12/17 (70,6%) hỏi bảo vệ hoặc lao công, 9/17 (52,9%) dùng mạng xã hội và
@@ -47,15 +49,14 @@ Diễn giải: Sinh viên kết hợp nhiều phương thức: 15/17 (88,2%) t�
 quy trình tìm lại đồ đang phân mảnh, chưa có một kênh thống nhất.
 
 <img width="990" height="569" alt="image" src="https://github.com/user-attachments/assets/5aabd354-3ab7-4211-bce8-3892e323a756" />
-Hình 3. Mức độ ảnh hưởng khi chưa có một kênh Lost & Found tập trung.
+<p align="center">## Hình 3. Mức độ ảnh hưởng khi chưa có một kênh Lost & Found tập trung.</p>
 
 Diễn giải: 13/17 người trả lời (76,5%) cho rằng việc thiếu một kênh tập
 trung gây ít nhất một mức độ bất tiện; trong đó 8/17 (47,1%) đánh giá là
 rất bất tiện và tốn thời gian.
 
 <img width="990" height="568" alt="image" src="https://github.com/user-attachments/assets/27117ab8-8f23-4c18-b348-c2b02e40d737" />
-Hình 4. Các vấn đề được ghi nhận khi sử dụng mạng xã hội cho Lost &
-Found.
+<p align="center">## Hình 4. Các vấn đề được ghi nhận khi sử dụng mạng xã hội cho Lost & Found.</p>
 
 Diễn giải: Hai vấn đề được chọn nhiều nhất là bài đăng dễ bị trôi
 (13/17, 76,5%) và việc duyệt bài chậm hoặc bị từ chối (12/17, 70,6%).
@@ -64,7 +65,7 @@ báo cáo từng đăng Lost & Found trên mạng xã hội, trong khi cả 17 n
 đều trả lời câu hỏi về khó khăn.
 
 <img width="990" height="569" alt="image" src="https://github.com/user-attachments/assets/d4ace2b7-6bfc-45e1-b086-94aaedc971e4" />
-Hình 5. Thái độ đối với xác thực danh tính HCMUT.
+<p align="center">## Hình 5. Thái độ đối với xác thực danh tính HCMUT.</p>
 
 Diễn giải: 16/17 người trả lời (94,1%) ủng hộ xác thực danh tính dựa
 trên HCMUT ở một mức độ nào đó. Một nửa hoàn toàn ủng hộ, trong khi một
