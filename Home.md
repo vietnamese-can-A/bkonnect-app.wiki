@@ -24,6 +24,6 @@ BKonnect is a proposed mobile application designed to help students report, sear
 ## Project Links
 
 - GitHub Organization: [organization link](https://github.com/vietnamese-can-A)
-- GitHub Repository: [Add repository link]
+- GitHub Repository: [repository link](https://github.com/[vietnamese-can-A/bkonnect-app](https://github.com/vietnamese-can-A/bkonnect-app))
 - GitHub Project: [Add project link]
 - Research Evidence: [Link Survey](https://docs.google.com/forms/d/e/1FAIpQLSdbGwgJQxPpJF3K_2K7aiFtQ9ZBSCbcRP9Ez0fhj8DJIio5zQ/viewform)
