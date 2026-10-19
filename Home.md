@@ -20,7 +20,6 @@ BKonnect is a proposed mobile application designed to help students report, sear
 10. [MVP Scope](https://github.com/vietnamese-can-A/bkonnect-app/wiki/MVP)
 11. [User Stories](https://github.com/vietnamese-can-A/bkonnect-app/wiki/User-Stories)
 12. [Critical User Flows](https://github.com/vietnamese-can-A/bkonnect-app/wiki/Critical-User-Flows)
-13. [Project Plan](https://google.com)
 
 ## Project Links
 
