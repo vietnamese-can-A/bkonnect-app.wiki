@@ -15,14 +15,14 @@ năng. Các câu trả lời về việc sẽ cài đặt hoặc sử dụng ứ
 tương lai chỉ được xem là tín hiệu về ý định, không phải bằng chứng cho
 việc thực sự chấp nhận sản phẩm.
 
-  Đặc điểm người tham gia                               Số lượng   Tỷ lệ
-  ----------------------------------------------------- ---------- --------
-  Tổng số phản hồi hợp lệ                               25         100,0%
-  Chủ yếu học tại cơ sở Dĩ An                           23         92%
-  Thường xuyên học ở cả hai cơ sở                       2          8%
-  Đã từng làm mất đồ trong trường ít nhất một lần       20         80%
-  Đã từng nhặt được đồ / hỗ trợ trả lại đồ              17         68%
-  Đã từng đăng nội dung Lost & Found trên mạng xã hội   9          36%
+| Đặc điểm người tham gia | Số lượng | Tỷ lệ |
+|---|---:|---:|
+| Tổng số phản hồi hợp lệ | 25 | 100,0% |
+| Chủ yếu học tại cơ sở Dĩ An | 23 | 92% |
+| Thường xuyên học ở cả hai cơ sở | 2 | 8% |
+| Đã từng làm mất đồ trong trường ít nhất một lần | 20 | 80% |
+| Đã từng nhặt được đồ / hỗ trợ trả lại đồ | 17 | 68% |
+| Đã từng đăng nội dung Lost & Found trên mạng xã hội | 9 | 36% |
 
 ## 3. Kết quả Khảo sát
 
@@ -31,7 +31,7 @@ hỏi nghiên cứu được giao. Với các câu hỏi cho phép chọn nhiề
 tổng tỷ lệ có thể vượt quá 100% vì mỗi người trả lời có thể chọn nhiều
 hơn một lựa chọn.
 
-<img width="990" height="570" alt="image" src="https://github.com/user-attachments/assets/83b2f989-0cc7-47a1-bed7-f5b83e76b54a" />
+<img width="486" height="218" alt="Screenshot 2026-10-20 140534" src="https://github.com/user-attachments/assets/5ad9e065-41bc-4fca-9b02-e01ae4524018" />
 <p align="center">Hình 1. Trải nghiệm làm mất đồ cá nhân trong khuôn viên trường.</p>
 
 
@@ -39,7 +39,8 @@ Diễn giải: 80% người tham gia khảo sát cho biết đã từng làm m�
 trường ít nhất một lần. Điều này cho thấy vấn đề này khá quen thuộc với
 phần lớn người tham gia trong mẫu khảo sát.
 
-<img width="990" height="568" alt="image" src="https://github.com/user-attachments/assets/16dffa1d-db85-40e5-8f1b-d32df473c31f" />
+
+<img width="476" height="221" alt="Screenshot 2026-10-20 140720" src="https://github.com/user-attachments/assets/24f69d73-1b7e-44df-89fb-a9581513322f" />
  <p align="center">Hình 2. Các cách hiện được sử dụng để tìm đồ thất lạc.</p>
 
 
@@ -48,14 +49,14 @@ Diễn giải: Sinh viên kết hợp nhiều phương thức: 20/25 (80%) tự 
 11/25 (44%) từng bỏ cuộc hoặc không tiếp tục tìm. Mô hình này cho thấy
 quy trình tìm lại đồ đang phân mảnh, chưa có một kênh thống nhất.
 
-<img width="990" height="569" alt="image" src="https://github.com/user-attachments/assets/5aabd354-3ab7-4211-bce8-3892e323a756" />
+<img width="473" height="213" alt="Screenshot 2026-10-20 140739" src="https://github.com/user-attachments/assets/65e888b9-2ebb-4c89-99c0-d82eb75f486b" />
  <p align="center">Hình 3. Mức độ ảnh hưởng khi chưa có một kênh Lost & Found tập trung.</p>
 
 Diễn giải: 19/25 người trả lời (76%) cho rằng việc thiếu một kênh tập
 trung gây ít nhất một mức độ bất tiện; trong đó 10/25 (40%) đánh giá là
 rất bất tiện và tốn thời gian.
 
-<img width="990" height="568" alt="image" src="https://github.com/user-attachments/assets/27117ab8-8f23-4c18-b348-c2b02e40d737" />
+<img width="485" height="234" alt="Screenshot 2026-10-20 140755" src="https://github.com/user-attachments/assets/15a80428-8448-47da-a29a-04c1f0367493" />
 <p align="center">Hình 4. Các vấn đề được ghi nhận khi sử dụng mạng xã hội cho Lost & Found.</p>
 
 Diễn giải: Hai vấn đề được chọn nhiều nhất là bài đăng dễ bị trôi
@@ -64,7 +65,7 @@ Tuy nhiên, kết quả này cần được diễn giải thận trọng vì ch�
 báo cáo từng đăng Lost & Found trên mạng xã hội, trong khi cả 25 người
 đều trả lời câu hỏi về khó khăn.
 
-<img width="990" height="569" alt="image" src="https://github.com/user-attachments/assets/d4ace2b7-6bfc-45e1-b086-94aaedc971e4" />
+<img width="479" height="225" alt="Screenshot 2026-10-20 140807" src="https://github.com/user-attachments/assets/9789b757-6d84-445c-b40c-88c9b89c2805" />
 <p align="center">Hình 5. Thái độ đối với xác thực danh tính HCMUT.</p>
 
 Diễn giải: 24/25 người trả lời (96%) ủng hộ xác thực danh tính dựa
@@ -75,31 +76,11 @@ trình xác thực cũng quan trọng.
 
 Các tín hiệu khảo sát bổ sung liên quan đến nhu cầu người dùng:
 
-  -----------------------------------------------------------------------
-  Tín hiệu                Kết quả                 Diễn giải
-  ----------------------- ----------------------- -----------------------
-  Bảo vệ các đặc điểm     22/24 người trả lời câu Cơ chế xác minh chủ sở
-  nhận dạng               này chấp nhận việc ẩn   hữu có bảo vệ riêng tư
-                          các đặc điểm nhận dạng  phù hợp với kỳ vọng của
-                          quan trọng; 14 người    người trả lời.
-                          đánh giá là rất hợp     
-                          lý/an toàn và 8 người   
-                          thấy hơi bất tiện nhưng 
-                          vẫn chấp nhận được.     
-
-  Thời gian chờ để được   16/25 (64%) sẵn sàng  Tốc độ và thông báo kịp
-  khớp / tìm lại đồ       chờ không quá ba ngày   thời có khả năng ảnh
-                          để có kết quả khớp; 9   hưởng mạnh đến mức độ
-                          người mong có kết quả   hữu ích cảm nhận được.
-                          trong vòng 24 giờ.      
-
-  Ý định cài bản beta     13/25 nói sẽ cài ngay; 6 Đây chỉ là ý định tương
-                          chỉ cài khi họ làm      lai được tự báo cáo,
-                          mất/nhặt được đồ; 5     không nên được xem là
-                          muốn xem đánh giá từ    evidence về adoption
-                          người khác trước.       thực tế.
-  -----------------------------------------------------------------------
-
+| Tín hiệu | Kết quả | Diễn giải |
+|---|---|---|
+| Bảo vệ các đặc điểm nhận dạng | 22/24 người trả lời câu này chấp nhận việc ẩn các đặc điểm nhận dạng quan trọng; 14 người đánh giá là rất hợp lý/an toàn và 8 người thấy hơi bất tiện nhưng vẫn chấp nhận được. | Cơ chế xác minh chủ sở hữu có bảo vệ riêng tư phù hợp với kỳ vọng của người trả lời. |
+| Thời gian chờ để được khớp / tìm lại đồ | 16/25 (64%) sẵn sàng chờ không quá ba ngày để có kết quả khớp; 9 người mong có kết quả trong vòng 24 giờ. | Tốc độ và thông báo kịp thời có khả năng ảnh hưởng mạnh đến mức độ hữu ích cảm nhận được. |
+| Ý định cài bản beta | 13/25 nói sẽ cài ngay; 6 chỉ cài khi họ làm mất/nhặt được đồ; 5 muốn xem đánh giá từ người khác trước. | Đây chỉ là ý định tương lai được tự báo cáo, không nên được xem là evidence về adoption thực tế. |
 ## 4. Các Phát hiện Chính và Nhu cầu Người dùng
 
 Phát hiện 1 - Tình huống mất đồ khá quen thuộc với mẫu khảo sát. 80%
