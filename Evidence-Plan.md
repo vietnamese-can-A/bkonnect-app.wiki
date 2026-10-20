@@ -62,8 +62,3 @@ BKonnect.
                                       ý định tương lai thay vì hành vi
                                       quan sát được.
   -----------------------------------------------------------------------
-
-Lưu ý: Vì khảo sát đã được tạo trước khi báo cáo chính thức này được
-lập, Evidence Plan trên mô tả logic evidence được áp dụng cho công cụ
-khảo sát hiện có. Ở vòng nghiên cứu tiếp theo, Evidence Plan nên được
-xác định trước khi thu thập dữ liệu.
