@@ -11,8 +11,7 @@ BKonnect là dự án ứng dụng di động hỗ trợ sinh viên HCMUT tìm k
 
 Dự án hướng đến xây dựng một nền tảng Lost & Found tập trung, cho phép sinh viên đăng thông tin đồ vật bị mất hoặc nhặt được, tìm kiếm bài đăng liên quan và kết nối để trao trả đồ vật thông qua quy trình xác minh quyền sở hữu.
 
-Trong giai đoạn đầu, BKonnect tập trung phục vụ sinh viên HCMUT tại hai cơ sở, thay vì mở rộng ngay đến nhiều trường đại học hoặc cộng đồng bên ngoài.
-
+Trong giai đoạn đầu, BKonnect tập trung phục vụ sinh viên HCMUT tại cơ sở Dĩ An và cơ sở Lý Thường Kiêt·.
 ## 2. Problem Statement
 
 Trong quá trình học tập và sinh hoạt tại HCMUT, sinh viên có thể làm rơi hoặc bỏ quên những vật dụng cá nhân như thẻ sinh viên, thẻ xe, ví tiền, điện thoại và các thiết bị học tập.
@@ -29,13 +28,13 @@ Tuy nhiên, các phương pháp hiện tại vẫn tồn tại những hạn ch�
 
 ### Initial Survey Evidence
 
-Nhóm đã thực hiện khảo sát ban đầu với 17 người tham gia.
+Nhóm đã thực hiện khảo sát ban đầu với 25 người tham gia.
 
 | Nội dung khảo sát | Kết quả |
 |---|---:|
-| Từng thất lạc đồ ít nhất một lần | 14/17 (82,4%) |
-| Nhận thấy việc thiếu kênh tập trung gây bất tiện | 13/17 (76,5%) |
-| Chưa từng đăng bài tìm đồ trên các hội nhóm mạng xã hội | 11/17 (64,7%) |
+| Từng thất lạc đồ ít nhất một lần | 80% |
+| Nhận thấy việc thiếu kênh tập trung gây bất tiện | 76% |
+| Chưa từng đăng bài tìm đồ trên các hội nhóm mạng xã hội | 64% |
 
 Kết quả bước đầu cho thấy vấn đề thất lạc đồ và sự bất tiện trong quá trình tìm kiếm là những vấn đề đáng tiếp tục nghiên cứu.
 
@@ -72,8 +71,8 @@ Sinh viên nhặt được đồ vật và muốn trả lại cho người sở 
 - Đăng thông tin đồ vật nhặt được.
 - Hỗ trợ tìm kiếm chủ sở hữu.
 - Có quy trình kiểm tra thông tin trước khi trao trả.
-- Hạn chế việc trao nhầm đồ cho người không phải chủ sở hữu.
-- Cập nhật trạng thái khi món đồ đã được trả lại.
+- Hạn chế việc trao nhầm đồ cho người không phải chủ sở hữu.(Xem xét)
+- Cập nhật trạng thái khi món đồ đã được trả lại. (Xem xét)
 
 Hai nhóm người dùng có mối quan hệ trực tiếp với nhau. Giá trị của BKonnect phụ thuộc vào khả năng kết nối hiệu quả giữa người mất và người nhặt được đồ.
 
@@ -170,9 +169,9 @@ Nhóm xác định vấn đề thất lạc đồ trong khuôn viên trường, 
 
 **2. User Survey**
 
-Khảo sát ban đầu với 17 phản hồi cung cấp thông tin về trải nghiệm mất đồ, hành vi tìm kiếm, thái độ đối với các cơ chế bảo mật và ý định trải nghiệm ứng dụng.
+Khảo sát ban đầu với 25 phản hồi cung cấp thông tin về trải nghiệm mất đồ, hành vi tìm kiếm, thái độ đối với các cơ chế bảo mật và ý định trải nghiệm ứng dụng.
 
-Đáng chú ý, 9/17 người trả lời (52,9%) cho biết chắc chắn sẽ cài đặt bản Beta của ứng dụng. Đây là tín hiệu quan tâm ban đầu nhưng chưa phản ánh hành vi sử dụng thực tế.
+Đáng chú ý, hơn 52% người tham gia khảo sát  cho biết chắc chắn sẽ cài đặt bản Beta của ứng dụng. Đây là tín hiệu quan tâm ban đầu nhưng chưa phản ánh hành vi sử dụng thực tế.
 
 **3. Existing Solutions & Alternatives**
 
@@ -190,9 +189,3 @@ Các chức năng được đề xuất sẽ tiếp tục được đánh giá v
 
 ---
 
-## References
-
-- Assignment 1 – Product Discovery & Foundation.
-- BKonnect – Workshop & Week 3 Project Notes.
-- Khảo sát nhu cầu tìm kiếm và trao trả đồ thất lạc trong khuôn viên ĐH Bách khoa – Google Forms (17 responses).
-- Existing Solutions & Alternatives – Phân tích từ phần của Sơn.
