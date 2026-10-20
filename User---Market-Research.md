@@ -1,5 +1,5 @@
 Nghiên cứu sử dụng bảng hỏi Google Forms và được thực hiện trong khoảng
-một tháng. Khảo sát thu được 17 phản hồi hợp lệ; toàn bộ người trả lời
+một tháng. Khảo sát thu được 25 phản hồi hợp lệ; toàn bộ người trả lời
 đều là sinh viên HCMUT. Người tham gia được tuyển qua hai kênh: người
 quen của các thành viên nhóm đang học tại HCMUT và các bài đăng trong
 nhóm sinh viên HCMUT kêu gọi tham gia khảo sát.
@@ -17,12 +17,12 @@ việc thực sự chấp nhận sản phẩm.
 
   Đặc điểm người tham gia                               Số lượng   Tỷ lệ
   ----------------------------------------------------- ---------- --------
-  Tổng số phản hồi hợp lệ                               17         100,0%
-  Chủ yếu học tại cơ sở Dĩ An                           16         94,1%
-  Thường xuyên học ở cả hai cơ sở                       1          5,9%
-  Đã từng làm mất đồ trong trường ít nhất một lần       14         82,4%
-  Đã từng nhặt được đồ / hỗ trợ trả lại đồ              11         64,7%
-  Đã từng đăng nội dung Lost & Found trên mạng xã hội   6          35,3%
+  Tổng số phản hồi hợp lệ                               25         100,0%
+  Chủ yếu học tại cơ sở Dĩ An                           23         92%
+  Thường xuyên học ở cả hai cơ sở                       2          8%
+  Đã từng làm mất đồ trong trường ít nhất một lần       20         80%
+  Đã từng nhặt được đồ / hỗ trợ trả lại đồ              17         68%
+  Đã từng đăng nội dung Lost & Found trên mạng xã hội   9          36%
 
 ## 3. Kết quả Khảo sát
 
@@ -35,7 +35,7 @@ hơn một lựa chọn.
 <p align="center">Hình 1. Trải nghiệm làm mất đồ cá nhân trong khuôn viên trường.</p>
 
 
-Diễn giải: 14/17 người trả lời (82,4%) cho biết đã từng làm mất đồ trong
+Diễn giải: 80% người tham gia khảo sát cho biết đã từng làm mất đồ trong
 trường ít nhất một lần. Điều này cho thấy vấn đề này khá quen thuộc với
 phần lớn người tham gia trong mẫu khảo sát.
 
@@ -43,31 +43,31 @@ phần lớn người tham gia trong mẫu khảo sát.
  <p align="center">Hình 2. Các cách hiện được sử dụng để tìm đồ thất lạc.</p>
 
 
-Diễn giải: Sinh viên kết hợp nhiều phương thức: 15/17 (88,2%) tự tìm,
-12/17 (70,6%) hỏi bảo vệ hoặc lao công, 9/17 (52,9%) dùng mạng xã hội và
-7/17 (41,2%) từng bỏ cuộc hoặc không tiếp tục tìm. Mô hình này cho thấy
+Diễn giải: Sinh viên kết hợp nhiều phương thức: 20/25 (80%) tự tìm,
+17/25 (68%) hỏi bảo vệ hoặc lao công, 11/25 (44%) dùng mạng xã hội và
+11/25 (44%) từng bỏ cuộc hoặc không tiếp tục tìm. Mô hình này cho thấy
 quy trình tìm lại đồ đang phân mảnh, chưa có một kênh thống nhất.
 
 <img width="990" height="569" alt="image" src="https://github.com/user-attachments/assets/5aabd354-3ab7-4211-bce8-3892e323a756" />
  <p align="center">Hình 3. Mức độ ảnh hưởng khi chưa có một kênh Lost & Found tập trung.</p>
 
-Diễn giải: 13/17 người trả lời (76,5%) cho rằng việc thiếu một kênh tập
-trung gây ít nhất một mức độ bất tiện; trong đó 8/17 (47,1%) đánh giá là
+Diễn giải: 19/25 người trả lời (76%) cho rằng việc thiếu một kênh tập
+trung gây ít nhất một mức độ bất tiện; trong đó 10/25 (40%) đánh giá là
 rất bất tiện và tốn thời gian.
 
 <img width="990" height="568" alt="image" src="https://github.com/user-attachments/assets/27117ab8-8f23-4c18-b348-c2b02e40d737" />
 <p align="center">Hình 4. Các vấn đề được ghi nhận khi sử dụng mạng xã hội cho Lost & Found.</p>
 
 Diễn giải: Hai vấn đề được chọn nhiều nhất là bài đăng dễ bị trôi
-(13/17, 76,5%) và việc duyệt bài chậm hoặc bị từ chối (12/17, 70,6%).
-Tuy nhiên, kết quả này cần được diễn giải thận trọng vì chỉ có 6 người
-báo cáo từng đăng Lost & Found trên mạng xã hội, trong khi cả 17 người
+(19/25, 76%) và việc duyệt bài chậm hoặc bị từ chối (16/25, 64%).
+Tuy nhiên, kết quả này cần được diễn giải thận trọng vì chỉ có 9 người
+báo cáo từng đăng Lost & Found trên mạng xã hội, trong khi cả 25 người
 đều trả lời câu hỏi về khó khăn.
 
 <img width="990" height="569" alt="image" src="https://github.com/user-attachments/assets/d4ace2b7-6bfc-45e1-b086-94aaedc971e4" />
 <p align="center">Hình 5. Thái độ đối với xác thực danh tính HCMUT.</p>
 
-Diễn giải: 16/17 người trả lời (94,1%) ủng hộ xác thực danh tính dựa
+Diễn giải: 24/25 người trả lời (96%) ủng hộ xác thực danh tính dựa
 trên HCMUT ở một mức độ nào đó. Một nửa hoàn toàn ủng hộ, trong khi một
 nửa ủng hộ nhưng muốn có thêm lựa chọn đăng nhập thuận tiện. Điều này
 cho thấy yếu tố tin cậy được coi trọng, nhưng mức độ thuận tiện của quy
@@ -78,31 +78,31 @@ Các tín hiệu khảo sát bổ sung liên quan đến nhu cầu người dùn
   -----------------------------------------------------------------------
   Tín hiệu                Kết quả                 Diễn giải
   ----------------------- ----------------------- -----------------------
-  Bảo vệ các đặc điểm     16/16 người trả lời câu Cơ chế xác minh chủ sở
+  Bảo vệ các đặc điểm     22/24 người trả lời câu Cơ chế xác minh chủ sở
   nhận dạng               này chấp nhận việc ẩn   hữu có bảo vệ riêng tư
                           các đặc điểm nhận dạng  phù hợp với kỳ vọng của
-                          quan trọng; 11 người    người trả lời.
+                          quan trọng; 14 người    người trả lời.
                           đánh giá là rất hợp     
-                          lý/an toàn và 5 người   
+                          lý/an toàn và 8 người   
                           thấy hơi bất tiện nhưng 
                           vẫn chấp nhận được.     
 
-  Thời gian chờ để được   12/17 (70,6%) sẵn sàng  Tốc độ và thông báo kịp
+  Thời gian chờ để được   16/25 (64%) sẵn sàng  Tốc độ và thông báo kịp
   khớp / tìm lại đồ       chờ không quá ba ngày   thời có khả năng ảnh
-                          để có kết quả khớp; 7   hưởng mạnh đến mức độ
+                          để có kết quả khớp; 9   hưởng mạnh đến mức độ
                           người mong có kết quả   hữu ích cảm nhận được.
                           trong vòng 24 giờ.      
 
-  Ý định cài bản beta     9/17 nói sẽ cài ngay; 4 Đây chỉ là ý định tương
+  Ý định cài bản beta     13/25 nói sẽ cài ngay; 6 Đây chỉ là ý định tương
                           chỉ cài khi họ làm      lai được tự báo cáo,
-                          mất/nhặt được đồ; 4     không nên được xem là
+                          mất/nhặt được đồ; 5     không nên được xem là
                           muốn xem đánh giá từ    evidence về adoption
                           người khác trước.       thực tế.
   -----------------------------------------------------------------------
 
 ## 4. Các Phát hiện Chính và Nhu cầu Người dùng
 
-Phát hiện 1 - Tình huống mất đồ khá quen thuộc với mẫu khảo sát. 82,4%
+Phát hiện 1 - Tình huống mất đồ khá quen thuộc với mẫu khảo sát. 80%
 người trả lời từng làm mất đồ trong trường ít nhất một lần. Nhu cầu
 người dùng: có một cách đáng tin cậy để bắt đầu quá trình tìm lại đồ
 nhanh chóng khi sự cố xảy ra.
@@ -126,7 +126,7 @@ nhận đồ là chủ sở hữu hợp lệ mà không phải công khai quá n
 riêng tư.
 
 Phát hiện 5 - Người dùng kỳ vọng quá trình tìm lại đồ diễn ra tương đối
-nhanh. 70,6% sẵn sàng chờ không quá ba ngày để có kết quả khớp. Nhu cầu
+nhanh. 64% sẵn sàng chờ không quá ba ngày để có kết quả khớp. Nhu cầu
 người dùng: cơ chế khớp và thông báo cần đưa các kết quả tiềm năng đến
 người dùng kịp thời.
 
@@ -141,14 +141,14 @@ phụ trách.
 
 Giới hạn nghiên cứu:
 
--   Cỡ mẫu nhỏ: chỉ có 17 phản hồi. Kết quả mang tính thăm dò và không
+-   Cỡ mẫu nhỏ: chỉ có 25 phản hồi. Kết quả mang tính thăm dò và không
     phải thống kê đại diện cho toàn bộ sinh viên HCMUT.
 
 -   Thiên lệch lấy mẫu: người tham gia được tuyển qua người quen của
     thành viên nhóm và các group sinh viên, tạo ra thiên lệch do lấy mẫu
     thuận tiện và tự nguyện.
 
--   Mất cân bằng giữa các cơ sở: 16/17 người trả lời chủ yếu học tại cơ
+-   Mất cân bằng giữa các cơ sở: 23/25 người trả lời chủ yếu học tại cơ
     sở Dĩ An, do đó evidence phản ánh rất hạn chế nhóm sinh viên chủ yếu
     học tại cơ sở Lý Thường Kiệt.
 
@@ -156,8 +156,8 @@ Giới hạn nghiên cứu:
     hoặc nói rằng họ đã làm, không phải hành vi tìm lại đồ được quan sát
     trực tiếp.
 
--   Vấn đề skip logic: chỉ 6 người cho biết đã từng đăng Lost & Found
-    trên mạng xã hội, nhưng cả 17 người đều trả lời các câu hỏi tiếp
+-   Vấn đề skip logic: chỉ 9 người cho biết đã từng đăng Lost & Found
+    trên mạng xã hội, nhưng cả 25 người đều trả lời các câu hỏi tiếp
     theo về khó khăn và mức độ thành công. Vì vậy các kết quả này trộn
     lẫn trải nghiệm thực tế và câu trả lời mang tính giả định.
 
