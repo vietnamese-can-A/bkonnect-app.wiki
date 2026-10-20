@@ -18,8 +18,8 @@ Các giả định dưới đây được xây dựng dựa trên tài liệu Wo
 
 **Existing Evidence:**
 
-- 14/17 người khảo sát (82,4%) cho biết đã từng thất lạc đồ ít nhất một lần.
-- 13/17 người (76,5%) đánh giá việc thiếu một kênh Lost & Found tập trung gây bất tiện ở những mức độ khác nhau.
+- 80% người tham gia khảo sát cho biết đã từng thất lạc đồ ít nhất một lần.
+- 76,5% đánh giá việc thiếu một kênh Lost & Found tập trung gây bất tiện ở những mức độ khác nhau.
 - Các hội nhóm Facebook hiện là một trong những phương pháp tìm kiếm đồ thất lạc được nhóm xác định.
 
 **Remaining Uncertainty:** Chưa xác định được mức độ phổ biến của vấn đề trên toàn bộ HCMUT, tần suất phát sinh thực tế và mức độ ảnh hưởng đến người dùng.
@@ -36,11 +36,11 @@ Các giả định dưới đây được xây dựng dựa trên tài liệu Wo
 
 **Existing Evidence:**
 
-Khảo sát với 17 người tham gia ghi nhận:
+Khảo sát với 25 người tham gia ghi nhận:
 
-- 9/17 người (52,9%) cho biết chắc chắn sẽ cài đặt bản Beta.
-- 4/17 người (23,5%) chỉ cân nhắc cài đặt khi làm mất hoặc nhặt được đồ.
-- 4/17 người (23,5%) muốn xem đánh giá từ bạn bè trước khi quyết định.
+- 52% cho biết chắc chắn sẽ cài đặt bản Beta.
+- 24% sẽ cân nhắc cài đặt khi làm mất hoặc nhặt được đồ.
+- 20% muốn xem đánh giá từ bạn bè trước khi quyết định.
 
 Kết quả cho thấy một mức độ quan tâm ban đầu đối với BKonnect.
 
@@ -72,9 +72,9 @@ Kết quả cho thấy một mức độ quan tâm ban đầu đối với BKonn
 
 **Existing Evidence:**
 
-- 8/17 người (47,1%) hoàn toàn ủng hộ xác thực qua email trường.
-- 8/17 người (47,1%) đồng ý nhưng mong muốn có thêm phương thức đăng nhập khác.
-- 1/17 người (5,9%) cho rằng việc sử dụng email trường trên ứng dụng ngoài gây bất tiện.
+- 40% hoàn toàn ủng hộ xác thực qua email trường.
+- 56% đồng ý nhưng mong muốn có thêm phương thức đăng nhập khác.
+- 4% cho rằng việc sử dụng email trường trên ứng dụng ngoài gây bất tiện.
 
 **Remaining Uncertainty:** Chưa xác minh tính khả thi kỹ thuật của cơ chế xác thực, các điều kiện sử dụng tài khoản HCMUT và mức độ ảnh hưởng của quá trình đăng nhập đến trải nghiệm người dùng.
 
@@ -92,10 +92,10 @@ Kết quả cho thấy một mức độ quan tâm ban đầu đối với BKonn
 
 **Existing Evidence:**
 
-Trong số 16 người trả lời câu hỏi về cơ chế che giấu đặc điểm nhận dạng:
+Trong số 25 người trả lời câu hỏi về cơ chế che giấu đặc điểm nhận dạng:
 
-- 11/16 người (68,8%) đánh giá cơ chế này rất hợp lý và an toàn.
-- 5/16 người (31,3%) cho rằng cơ chế hơi rườm rà nhưng có thể chấp nhận.
+- 56% đánh giá cơ chế này rất hợp lý và an toàn.
+- 32% cho rằng cơ chế hơi rườm rà nhưng có thể chấp nhận.
 
 **Remaining Uncertainty:** Khảo sát mới phản ánh thái độ của người dùng đối với cơ chế đề xuất, chưa chứng minh quy trình Claim có thể ngăn ngừa mạo danh trong thực tế hoặc xử lý tốt các trường hợp không có bằng chứng sở hữu rõ ràng.
 
