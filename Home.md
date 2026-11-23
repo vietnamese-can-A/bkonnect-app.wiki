@@ -25,3 +25,15 @@ BKonnect is a proposed mobile application designed to help students report, sear
 - GitHub Repository: [repository link](https://github.com/vietnamese-can-A/bkonnect-app)
 - GitHub Project: [project link](https://github.com/orgs/vietnamese-can-A/projects/2)
 - Research Evidence: [Link Survey](https://docs.google.com/forms/d/e/1FAIpQLSdbGwgJQxPpJF3K_2K7aiFtQ9ZBSCbcRP9Ez0fhj8DJIio5zQ/viewform)
+## Assignment 2 — Design and Validation
+
+Nhóm giữ nguyên phạm vi MVP từ Assignment 1. Figma hiện tại là phiên bản sau kiểm thử và cải tiến.
+
+- [Usability Testing and Design Iteration](Usability-Testing-and-Design-Iteration)
+- [Design System and Prototype](Design-System-and-Prototype)
+- [AI Usage](AI-Usage)
+- [MVP Scope](MVP)
+- [Critical User Flows](Critical-User-Flows)
+- [Figma project](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect)
+- [Behance](https://www.behance.net/gallery/258493149/BKonnect)
+- [Landing page](https://vietnamese-can-a.github.io/bkonnect-app/)
