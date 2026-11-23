@@ -49,3 +49,12 @@ MVP phải cho phép thực hiện toàn bộ quy trình này mà không cần t
 | Bằng chứng có đủ để nhận đúng chủ sở hữu? | Email trường chỉ xác thực tài khoản, không chứng minh món đồ thuộc về người đó. Cần thử các tình huống nhận đúng, nhận nhầm và bằng chứng không đủ. |
 | Người dùng có cập nhật sau khi trao trả? | Nếu không xác nhận, trạng thái và số liệu kết quả có thể sai. Cần quan sát trong thử nghiệm và phân biệt trường hợp một bên/hai bên đã xác nhận. |
 | Thông tin riêng có được bảo vệ đúng? | Lộ bằng chứng hoặc thông tin liên hệ có thể tạo điều kiện nhận đồ gian dối. Cần kiểm thử quyền truy cập giữa các tài khoản. |
+
+4. **Verify:** Người nhặt xem bằng chứng riêng và quyết định chấp nhận hoặc từ chối yêu cầu. Sau khi chấp nhận, hệ thống chia sẻ thông tin liên hệ. Mỗi món đồ chỉ có một yêu cầu được chấp nhận tại một thời điểm.
+5. **Close:** Người nhặt xác nhận đã giao và người mất xác nhận đã nhận. Trường hợp hoàn tất khi cả hai xác nhận. Nếu trao trả thất bại, xử lý mở lại theo quy tắc MVP đã chốt.
+
+## Assignment 2 Review
+
+Nhóm giữ nguyên MVP từ Assignment 1. Các cải tiến sau kiểm thử tập trung vào hướng dẫn bằng chứng, phản hồi thao tác, trạng thái và phục hồi lỗi.
+
+[Chi tiết kiểm thử và cải tiến](Usability-Testing-and-Design-Iteration)
