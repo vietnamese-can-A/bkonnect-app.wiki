@@ -9,8 +9,8 @@ Nhóm giữ nguyên MVP từ Assignment 1. Figma hiện tại là phiên bản s
 - Ngày kiểm thử: [Điền ngày thực tế]
 - Điều phối viên: [Điền người phụ trách]
 - Thiết bị, hình thức thử: [Điền thông tin thực tế]
-- Phiên bản đã thử: [Tên hoặc link bản trước cải tiến]
-- Bản sau cải tiến: [Link frame/page Figma hiện tại]
+- Phiên bản đã thử: [Page 01 — BKonnect · Trước cải tiến](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=0-1)
+- Bản sau cải tiến: [Page 04 — BKonnect Prototype (57 màn hình MVP)](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-9796)
 
 ## 2. Mục tiêu
 
@@ -72,18 +72,26 @@ P02 tự hoàn thành đăng bài, tìm được chỉnh sửa và đóng bài. 
 
 ## 6. Cải tiến và bằng chứng
 
-Bảng sau đối chiếu các phát hiện với hướng xử lý. Nhóm cần xác nhận trạng thái từng mục theo bản Figma hiện tại.
+Bảng sau đối chiếu các phát hiện kiểm thử với các màn hình đã cập nhật trên bản Figma MVP cuối (Page 04):
 
 | Mã | Căn cứ | Hướng xử lý | Trạng thái và bằng chứng |
 |---|---|---|---|
-| I01 | T01: bằng chứng lặp mô tả công khai, chưa rõ yêu cầu về ảnh | Hướng dẫn đặc điểm riêng, thêm ví dụ và ghi ảnh tùy chọn | [Trạng thái + link frame] |
-| I02 | T01: chưa nhận biết yêu cầu đã gửi | Hiển thị đã gửi/chờ duyệt và lối xem yêu cầu | [Trạng thái + link frame] |
-| I03 | T02: tìm liên hệ trước khi duyệt, lo duyệt nhầm | Giải thích chia sẻ liên hệ sau chấp nhận và đường xử lý bàn giao thất bại | [Trạng thái + link frame] |
-| I04 | T03: nhầm xác nhận một phía với hoàn tất | Tách trạng thái đã giao, đã nhận và chờ phía còn lại | [Trạng thái + link frame] |
-| I05 | T04: khó tìm phục hồi, chưa hiểu hệ quả | Nút Bàn giao không thành công và giải thích trước khi mở lại | [Trạng thái + link frame] |
-| I06 | T05: trường tùy chọn/bắt buộc chưa rõ, khó tìm lỗi | Nhãn rõ, phản hồi lỗi và cách trở lại trường lỗi | [Trạng thái + link frame] |
+| I01 | T01: bằng chứng lặp mô tả công khai, chưa rõ yêu cầu về ảnh | Tách nhóm bộ lọc rõ nhãn tại Trang chủ; hướng dẫn đặc điểm riêng ngắn gọn và ghi rõ ảnh minh chứng tùy chọn | Đã cập nhật trên Figma — [D2: Trang chủ & bộ lọc](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-9932) & [D3: Gửi bằng chứng](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-10304) |
+| I02 | T01: chưa nhận biết yêu cầu đã gửi | Hiển thị rõ trạng thái *Đã gửi / Đang chờ duyệt* và lối theo dõi yêu cầu | Đã cập nhật luồng trạng thái trên [Page 04 (Nhóm M)](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-9796) |
+| I03 | T02: tìm liên hệ trước khi duyệt, lo duyệt nhầm | Hiển thị màn duyệt bằng chứng tách biệt và chỉ mở thông tin liên hệ sau khi người nhặt chấp nhận | Đã cập nhật trên Figma — [D4: Duyệt yêu cầu](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-10440) & [D5: Chia sẻ liên hệ](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-10475) |
+| I04 | T03: nhầm xác nhận một phía với hoàn tất | Tách trạng thái *Đã giao*, *Đã nhận*, hiển thị chờ phía còn lại và chỉ chốt *Đã trao trả* khi cả hai xác nhận | Đã cập nhật trên Figma — [D5: Theo dõi bàn giao](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-10475) & [D7: Đã trao trả](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-10522) |
+| I05 | T04: khó tìm phục hồi, chưa hiểu hệ quả | Bổ sung thao tác báo bàn giao không thành công, giải thích hệ quả và mở lại bài đăng theo quy tắc MVP | Đã cập nhật luồng quản lý mở lại trên [Page 04 (Nhóm Q)](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-9796) |
+| I06 | T05: trường tùy chọn/bắt buộc chưa rõ, khó tìm lỗi | Gom nhóm biểu mẫu đăng tin, làm rõ nhãn bắt buộc/tùy chọn và thiết kế trạng thái báo lỗi tại chỗ | Đã cập nhật trên Figma — [D8: Đăng tin chia nhóm](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-9958) |
 
-Với ít nhất một cải tiến có ý nghĩa đã thực hiện, thêm ảnh trước–sau, link frame và giải thích liên hệ với phát hiện kiểm thử. Phân biệt các đề xuất chưa thực hiện với thay đổi đã có.
+### Bằng chứng trước – sau tiêu biểu (Cải tiến I01, I03 & I04)
+
+- **Phát hiện kiểm thử:** Ở tác vụ T01 và T02/T03, người thử gặp khó khăn vì màn hình xác minh cũ chứa nhiều cảnh báo lặp, thiếu phân biệt rõ ảnh minh chứng tùy chọn, và màn hình bàn giao cũ dùng giao diện hội thoại kèm nhãn độ trùng khớp dễ gây hiểu nhầm với xác nhận sở hữu thật.
+- **Thay đổi đã thực hiện:** Rút gọn tiêu đề và câu hỏi đặc điểm riêng, ghi rõ ảnh tùy chọn ([D3](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-10304)); tách riêng bước duyệt yêu cầu ([D4](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-10440)), mở thông tin liên hệ sau khi chấp nhận ([D5](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-10475)) và phân tách rõ xác nhận hai phía trước khi đóng trường hợp ([D7](https://www.figma.com/design/FRXeyyjrLHzBwgK9oZdiw2/BKonnect?node-id=74-10522)).
+
+| Trước cải tiến (Bản gốc A5 / A6) | Sau cải tiến (Bản MVP cuối D3 / D5) |
+|---|---|
+| ![Trước: Xác minh A5](https://www.figma.com/spec/FRXeyyjrLHzBwgK9oZdiw2/image/c82e7cdc07f126c6728fdfdcdb1160f69c4a3549?w=450&h=986) | ![Sau: Gửi bằng chứng D3](https://www.figma.com/spec/FRXeyyjrLHzBwgK9oZdiw2/image/8d44fca1605cedeeb6f8e0b6da11af1134a46234?w=390&h=959) |
+| ![Trước: Bàn giao A6](https://www.figma.com/spec/FRXeyyjrLHzBwgK9oZdiw2/image/b6219369fe74cad4b2a19202c0a8edd020bed744?w=406&h=1533) | ![Sau: Liên hệ & Bàn giao D5](https://www.figma.com/spec/FRXeyyjrLHzBwgK9oZdiw2/image/d015cc81f09efa3fd302b7269283f56fb6115600?w=390&h=1527) |
 
 ## 7. Giới hạn của prototype
 
